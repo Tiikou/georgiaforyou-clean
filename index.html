@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="g1TKjCgJJHzZ-b-vm7-oUajaf3blYgPvx4-U-YV7joI" />
 <title>Georgia For You — Туры и экскурсии по Грузии | georgiaforyou.ru</title>
-<meta name="description" content="Туры по Грузии на 4–8 дней с отелями, трансферами и местными гидами, групповые ($30–$71) и индивидуальные экскурсии (€50–€95), оформление обязательной страховки 2026 за $2,5/день.">
+<meta name="description" content="Туры по Грузии на 4–8 дней с отелями, завтраками и переездами, групповые ($30–$71) и индивидуальные экскурсии (€50–€95), оформление обязательной страховки 2026 за $2,5/день.">
 <link rel="canonical" href="https://georgiaforyou.ru/">
 <link rel="icon" href="/favicon.ico">
 <meta property="og:type" content="website">
@@ -15,6 +15,7 @@
 <meta property="og:description" content="Туры на 4–8 дней, групповые и индивидуальные экскурсии из Тбилиси и Батуми, страховка 2026 за $2,5/день.">
 <meta property="og:url" content="https://georgiaforyou.ru/">
 <meta property="og:image" content="https://georgiaforyou.ru/gfy/caucasus-sunset-hero_film.jpg">
+<meta name="theme-color" content="#0F1318">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -56,455 +57,482 @@
 </script>
 <style>
 :root{
-  --void:#0E0C0A;
-  --stone:#151210;
-  --bordeaux:#3B1118;
-  --champagne:#D6B27C;
-  --champagne-l:#EAD0A6;
-  --ivory:#F7F3EC;
-  --ivory-dim:#B9B0A4;
-  --hair-d:rgba(247,243,236,.15);
+  --void:#0F1318;
+  --deep:#151B22;
+  --ivory:#F7F5F0;
+  --sand:#D9BA8C;
+  --sand-l:#EED3A9;
+  --muted:#9AA2AC;
+  --hair:rgba(247,245,240,.15);
   --serif:'Cormorant Garamond',Georgia,serif;
   --sans:'Manrope',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:hidden}
-body{background:var(--void);color:var(--ivory);font:300 16px/1.62 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;width:100%}
+body{background:var(--void);color:var(--ivory);font:400 15px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;width:100%}
 a{color:inherit;text-decoration:none}
-.w{width:100%;max-width:1360px;margin:0 auto;padding:0 52px}
+button,select,input{font-family:inherit}
+.w{max-width:1360px;margin:0 auto;padding:0 52px}
 
-.nav{position:fixed;top:0;left:0;right:0;z-index:60;border-bottom:1px solid rgba(247,243,236,.12);background:linear-gradient(180deg,rgba(14,12,10,.78) 0%,rgba(14,12,10,.22) 100%);backdrop-filter:blur(8px);transition:.25s}
-.nav.scrolled{background:rgba(14,12,10,.94)}
-.nav-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:82px}
-.nav-l{display:flex;gap:32px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:rgba(247,243,236,.84)}
-.nav-l a:hover{color:var(--champagne-l)}
+.top-info{background:#0B0E12;border-bottom:1px solid rgba(247,245,240,.08);font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.top-info-in{display:flex;justify-content:space-between;align-items:center;padding:10px 0;gap:16px;flex-wrap:wrap}
+
+.nav{position:sticky;top:0;z-index:40;background:rgba(15,19,24,.90);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair)}
+.nav-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:82px;gap:20px}
+.nav-l{display:flex;gap:30px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(247,245,240,.84)}
+.nav-l a:hover{color:var(--sand-l)}
 .crest{text-align:center}
-.crest b{display:block;font:500 22px/1 var(--serif);letter-spacing:.22em;text-transform:uppercase;color:var(--ivory)}
-.crest small{display:block;font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--champagne);margin-top:5px}
-.nav-r{display:flex;justify-content:flex-end;align-items:center;gap:28px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase}
-.nav-r .cta{border:1px solid var(--champagne);padding:11px 22px;color:var(--champagne-l);transition:.25s}
-.nav-r .cta:hover{background:var(--champagne);color:var(--void)}
+.crest b{display:block;font:500 22px/1 var(--serif);letter-spacing:.22em;text-transform:uppercase;color:var(--ivory);white-space:nowrap}
+.crest small{display:block;font-size:9px;letter-spacing:.30em;text-transform:uppercase;color:var(--sand);margin-top:6px;white-space:nowrap}
+.nav-r{display:flex;justify-content:flex-end;align-items:center;gap:24px}
+.nav-r .tel{font-size:12px;letter-spacing:.12em;color:var(--ivory);font-weight:500;white-space:nowrap}
+.nav-r .cta{background:var(--ivory);color:var(--void);padding:13px 26px;font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;transition:.25s;white-space:nowrap}
+.nav-r .cta:hover{background:var(--sand)}
 
+/* 1. HERO (SONEVA × MRIYA) */
 .hero{
-  min-height:100vh;position:relative;display:flex;flex-direction:column;justify-content:space-between;
-  padding:108px 0 32px;overflow:hidden;background:#100D0B
-}
-.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;transition:opacity .7s ease;z-index:0}
-.hero-scrim{
-  position:absolute;inset:0;z-index:1;
+  position:relative;min-height:calc(100vh - 118px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
   background:
-    linear-gradient(90deg,rgba(14,11,9,.82) 0%,rgba(14,11,9,.42) 52%,rgba(14,11,9,.12) 100%),
-    linear-gradient(180deg,rgba(14,11,9,.52) 0%,rgba(14,11,9,.06) 36%,rgba(14,11,9,.94) 100%);
+    linear-gradient(180deg, rgba(15,19,24,.46) 0%, rgba(15,19,24,.30) 44%, rgba(15,19,24,.88) 100%),
+    url('/gfy/caucasus-sunset-hero_film.jpg') center/cover no-repeat;
+  padding:56px 24px 48px;
 }
-.hero-body{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end;margin:auto;padding:28px 52px 36px}
-.h-sub-top{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--champagne-l);margin-bottom:24px;display:flex;align-items:center;gap:16px}
-.h-sub-top::before{content:"";width:38px;height:1px;background:var(--champagne)}
-.hero h1{font:400 clamp(54px,6.4vw,94px)/0.94 var(--serif);letter-spacing:-.015em;margin-bottom:26px;color:var(--ivory)}
-.hero h1 em{font-style:italic;color:var(--champagne-l)}
-.hero-p{font-size:17px;line-height:1.68;color:rgba(247,243,236,.88);max-width:48ch;margin-bottom:36px;font-weight:300}
-.h-acts{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-.btn-maison{
-  background:var(--champagne);color:var(--void);padding:16px 34px;font-size:11px;font-weight:600;
-  letter-spacing:.2em;text-transform:uppercase;transition:.25s;border:1px solid var(--champagne);display:inline-block
-}
-.btn-maison:hover{background:var(--champagne-l);border-color:var(--champagne-l)}
-.btn-hair{
-  background:transparent;color:var(--ivory);padding:16px 30px;font-size:11px;font-weight:500;
-  letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(247,243,236,.42);transition:.25s;display:inline-block
-}
-.btn-hair:hover{border-color:var(--champagne-l);color:var(--champagne-l)}
+.hero-in{max-width:960px;width:100%}
+.hero-kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--sand-l);margin-bottom:20px}
+.hero h1{font:400 clamp(34px,6.4vw,86px)/0.98 var(--serif);letter-spacing:.03em;text-transform:uppercase;color:#fff;margin-bottom:22px;text-shadow:0 12px 44px rgba(0,0,0,.45)}
+.hero-lead{font-size:17px;line-height:1.68;color:rgba(247,245,240,.92);max-width:58ch;margin:0 auto 40px;font-weight:300}
 
-.chapters{justify-self:end;width:276px;border-top:1px solid var(--hair-d)}
-.ch-btn{
-  width:100%;background:transparent;border:none;border-bottom:1px solid var(--hair-d);
-  padding:16px 2px;color:rgba(247,243,236,.65);display:flex;justify-content:space-between;align-items:baseline;
-  font:400 13px/1 var(--sans);letter-spacing:.06em;cursor:pointer;transition:.25s;text-align:left
+.soneva-bar{
+  width:100%;max-width:1060px;margin:0 auto;
+  display:grid;grid-template-columns:1.35fr 1fr 1fr auto;
+  background:rgba(15,19,24,.78);backdrop-filter:blur(16px);
+  border:1px solid rgba(247,245,240,.24);text-align:left;
 }
-.ch-btn i{font:italic 17px/1 var(--serif);color:var(--champagne)}
-.ch-btn.on,.ch-btn:hover{color:var(--ivory);border-bottom-color:var(--champagne)}
+.sb-col{padding:18px 24px;border-right:1px solid rgba(247,245,240,.16)}
+.sb-col label{display:block;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);margin-bottom:7px}
+.sb-col select{width:100%;background:transparent;border:none;color:#fff;font:400 14px var(--sans);outline:none;cursor:pointer}
+.sb-col select option{background:#151B22;color:#fff}
+.sb-btn{background:var(--ivory);color:var(--void);border:none;padding:0 36px;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;transition:.25s;white-space:nowrap}
+.sb-btn:hover{background:var(--sand)}
 
-.finder{
-  position:relative;z-index:2;
-  background:rgba(16,13,11,.78);backdrop-filter:blur(16px);border:1px solid rgba(247,243,236,.20);
-  padding:20px 26px;display:grid;grid-template-columns:repeat(4,1fr) auto;gap:22px;align-items:end
+/* 2. CATALOG */
+.sec-dest{
+  padding:112px 0;
+  background:linear-gradient(180deg, rgba(15,19,24,.92), rgba(21,27,34,.95)), url('/gfy/maison_obsidian_bg.jpg') center/cover no-repeat;
+  border-top:1px solid var(--hair);
 }
-.f-col{border-right:1px solid rgba(247,243,236,.12);padding-right:18px}
-.f-col:last-of-type{border-right:none}
-.f-col label{display:block;font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne);margin-bottom:8px}
-.f-col select{
-  width:100%;background:transparent;border:none;border-bottom:1px solid rgba(247,243,236,.24);color:var(--ivory);
-  padding:6px 0 8px;font:400 14px var(--sans);outline:none;cursor:pointer
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:44px;flex-wrap:wrap}
+.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--sand);display:block;margin-bottom:12px}
+.sec-h h2{font:400 clamp(38px,4.6vw,60px)/0.98 var(--serif);letter-spacing:-.01em}
+.tabs{display:flex;gap:12px;flex-wrap:wrap}
+.tab-btn{
+  background:transparent;border:1px solid rgba(247,245,240,.24);color:rgba(247,245,240,.78);
+  padding:13px 24px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:.2s;
 }
-.f-col select option{background:#161210;color:#fff}
-.f-go{
-  background:var(--champagne);color:var(--void);border:none;padding:15px 30px;
-  font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:.2s
-}
-.f-go:hover{background:var(--champagne-l)}
+.tab-btn:hover{border-color:var(--sand-l);color:#fff}
+.tab-btn.on{background:var(--ivory);color:var(--void);border-color:var(--ivory);font-weight:600}
 
-.sec-catalog{
-  color:var(--ivory);padding:118px 0 124px;border-top:1px solid var(--hair-d);
-  background:
-    linear-gradient(180deg,rgba(14,12,10,.82) 0%,rgba(18,15,13,.88) 50%,rgba(14,12,10,.94) 100%),
-    url('/gfy/maison_obsidian_bg.jpg') center top / cover no-repeat;
-}
-.cat-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;padding-bottom:38px;border-bottom:1px solid var(--hair-d);margin-bottom:64px;flex-wrap:wrap}
-.kicker-d{display:block;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne);margin-bottom:14px}
-.cat-head h2{font:400 clamp(44px,5vw,68px)/0.96 var(--serif);letter-spacing:-.015em;color:var(--ivory)}
-.cat-tabs{display:flex;gap:28px}
-.cat-tab{
-  background:transparent;border:none;border-bottom:1px solid transparent;padding:0 0 10px;
-  font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ivory-dim);cursor:pointer;transition:.2s
-}
-.cat-tab.on{color:var(--champagne-l);border-bottom-color:var(--champagne)}
+.d-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px}
+.d-card{display:flex;flex-direction:column;border-bottom:1px solid var(--hair);padding-bottom:32px}
+.d-pic{aspect-ratio:16/10;overflow:hidden;margin-bottom:22px;background:#0b0e12}
+.d-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
+.d-card:hover .d-pic img{transform:scale(1.03)}
+.d-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.d-top span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand)}
+.d-top b{font:500 20px/1 var(--serif);color:var(--sand-l);white-space:nowrap}
+.d-card h3{font:400 32px/1.1 var(--serif);margin-bottom:10px;color:#fff}
+.d-card p{font-size:14px;color:rgba(247,245,240,.76);line-height:1.68;margin-bottom:20px;max-width:54ch}
+.d-actions{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:auto}
+.d-link{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ivory);border-bottom:1px solid rgba(247,245,240,.42);padding-bottom:4px}
+.d-link:hover{color:var(--sand-l);border-color:var(--sand-l)}
+.d-link.sub{color:var(--muted);border-color:rgba(154,162,172,.35)}
+.d-link.sub:hover{color:var(--ivory);border-color:var(--ivory)}
 
-.plates{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;margin-bottom:84px;align-items:start}
-.plates.flip{grid-template-columns:.85fr 1.15fr;margin-bottom:0}
-.plate{display:grid;gap:22px}
-.plate-pic{overflow:hidden;background:#0C0A09;aspect-ratio:16/10.5;border:1px solid rgba(247,243,236,.10)}
-.plates .plate:nth-child(2) .plate-pic{aspect-ratio:4/3.6}
-.plates.flip .plate:nth-child(1) .plate-pic{aspect-ratio:4/3.6}
-.plates.flip .plate:nth-child(2) .plate-pic{aspect-ratio:16/10.5}
-.plate-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.16,1,.3,1)}
-.plate:hover .plate-pic img{transform:scale(1.035)}
-
-.plate-meta{display:grid;gap:10px;padding-top:4px}
-.plate-top{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ivory-dim);padding-bottom:12px;border-bottom:1px solid var(--hair-d)}
-.plate-top b{color:var(--champagne-l);font-weight:600;font-size:13px;letter-spacing:.1em}
-.plate h3{font:400 clamp(30px,2.8vw,40px)/1.06 var(--serif);letter-spacing:-.01em;margin-top:4px;color:var(--ivory)}
-.plate p{font-size:15px;line-height:1.68;color:var(--ivory-dim);max-width:52ch}
-.plate-link{
-  justify-self:start;margin-top:6px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--champagne-l);border-bottom:1px solid rgba(234,208,166,.45);padding-bottom:4px;transition:.2s
+/* 3. INSURANCE */
+.sec-ins{
+  padding:104px 0;
+  background:linear-gradient(100deg, rgba(15,19,24,.94) 10%, rgba(44,18,22,.82) 100%), url('/gfy/maison_bordeaux_bg.jpg') center/cover no-repeat;
+  border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);
 }
-.plate-link:hover{color:var(--ivory);border-color:var(--ivory)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.v-grid h2{font:400 clamp(38px,4.4vw,58px)/0.98 var(--serif);margin:14px 0 20px}
+.v-grid p{font-size:16px;line-height:1.72;color:rgba(247,245,240,.86);max-width:48ch;margin-bottom:26px}
+.v-table{border-top:1px solid var(--hair)}
+.v-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--hair);font-size:15px}
+.v-row span{color:rgba(247,245,240,.86)}
+.v-row b{font:500 21px/1 var(--serif);color:var(--sand-l);white-space:nowrap}
 
-.sec-bordeaux{
-  padding:118px 0;color:var(--ivory);border-top:1px solid rgba(214,178,124,.22);border-bottom:1px solid rgba(214,178,124,.22);
-  background:
-    linear-gradient(90deg,rgba(45,13,19,.52) 0%,rgba(45,13,19,.30) 100%),
-    url('/gfy/maison_bordeaux_bg.jpg') center / cover no-repeat;
+/* 4. INTERACTIVE QUIZ */
+.sec-quiz{padding:112px 0 100px;background:var(--void)}
+.quiz-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.quiz-intro h2{font:400 clamp(36px,4.2vw,54px)/1.02 var(--serif);margin:12px 0 18px}
+.quiz-intro p{font-size:15px;color:var(--muted);line-height:1.7;max-width:42ch;margin-bottom:28px}
+.quiz-perks{border-top:1px solid var(--hair)}
+.quiz-perk{padding:14px 0;border-bottom:1px solid var(--hair);font-size:14px;color:rgba(247,245,240,.80);display:flex;justify-content:space-between;gap:12px}
+.quiz-perk b{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--sand)}
+
+.quiz-box{border:1px solid rgba(217,186,140,.28);background:rgba(21,27,34,.86);padding:40px}
+.q-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.q-step-lbl{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--sand)}
+.q-bar{height:2px;background:rgba(247,245,240,.12);margin-bottom:28px;overflow:hidden}
+.q-bar-fill{height:100%;background:var(--sand);width:25%;transition:width .3s ease}
+.q-title{font:400 30px/1.15 var(--serif);color:#fff;margin-bottom:22px}
+.q-sub{font-size:13px;color:var(--muted);margin:-12px 0 20px}
+.q-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+.q-opt{
+  background:rgba(15,19,24,.72);border:1px solid rgba(247,245,240,.18);
+  padding:16px 18px;text-align:left;color:rgba(247,245,240,.88);cursor:pointer;transition:.2s;
+  display:flex;flex-direction:column;gap:4px;
 }
-.b-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
-.b-photo{position:relative;overflow:hidden;aspect-ratio:4/3.3;border:1px solid rgba(214,178,124,.26)}
-.b-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.b-cap{margin-top:16px;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--champagne-l)}
+.q-opt strong{font-size:14px;font-weight:500;color:#fff}
+.q-opt small{font-size:12px;color:var(--muted)}
+.q-opt:hover{border-color:var(--sand)}
+.q-opt.on{border-color:var(--sand-l);background:rgba(217,186,140,.14)}
 
-.b-copy{display:grid;gap:22px}
-.b-copy h2{font:400 clamp(40px,4.4vw,60px)/0.98 var(--serif)}
-.b-copy h2 em{font-style:italic;color:var(--champagne-l)}
-.b-copy p{font-size:16px;line-height:1.72;color:rgba(247,243,236,.86);max-width:48ch}
-.b-ledger{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--hair-d);border-bottom:1px solid var(--hair-d);margin:8px 0}
-.b-cell{padding:22px 0}
-.b-cell:first-child{border-right:1px solid var(--hair-d);padding-right:24px}
-.b-cell:last-child{padding-left:28px}
-.b-cell b{display:block;font:400 36px/1 var(--serif);color:var(--champagne-l);margin-bottom:6px}
-.b-cell span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ivory-dim)}
-
-.sec-obsidian{
-  padding:118px 0 96px;color:var(--ivory);
-  background:
-    linear-gradient(180deg,rgba(14,12,10,.68) 0%,rgba(14,12,10,.88) 100%),
-    url('/gfy/maison_obsidian_bg.jpg') center top / cover no-repeat;
+.q-group-lbl{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);margin:18px 0 10px}
+.q-chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.q-chip{
+  background:rgba(15,19,24,.72);border:1px solid rgba(247,245,240,.18);
+  padding:10px 16px;font-size:13px;color:rgba(247,245,240,.86);cursor:pointer;transition:.2s;
 }
-.ai-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:start}
-.ai-grid h2{font:400 clamp(40px,4.4vw,58px)/0.98 var(--serif);margin:14px 0 18px}
-.ai-grid .lead{font-size:16px;line-height:1.68;color:var(--ivory-dim);max-width:44ch;margin-bottom:32px}
-.ai-opts{display:grid;border-top:1px solid var(--hair-d)}
-.ai-opt{
-  background:transparent;border:none;border-bottom:1px solid var(--hair-d);padding:18px 4px;
-  color:rgba(247,243,236,.74);font:400 15px var(--sans);text-align:left;cursor:pointer;
-  display:flex;justify-content:space-between;align-items:center;transition:.2s
-}
-.ai-opt.on,.ai-opt:hover{color:var(--champagne-l);padding-left:10px;border-bottom-color:var(--champagne)}
+.q-chip:hover{border-color:var(--sand)}
+.q-chip.on{border-color:var(--sand-l);background:rgba(217,186,140,.16);color:#fff}
 
-.ai-letter{
-  border:1px solid rgba(214,178,124,.30);background:rgba(14,12,10,.76);backdrop-filter:blur(12px);
-  padding:42px;display:grid;gap:22px
-}
-.ai-l-top{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne);padding-bottom:16px;border-bottom:1px solid var(--hair-d)}
-.ai-l-body{font:400 22px/1.45 var(--serif);color:var(--ivory)}
-.ai-l-price{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--champagne-l)}
+.q-summary{border-top:1px solid var(--hair);margin-bottom:24px}
+.q-sum-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--hair);font-size:14px}
+.q-sum-row span{color:var(--muted)}
+.q-sum-row b{color:#fff;font-weight:500;text-align:right}
 
-.foot{background:var(--void);border-top:1px solid var(--hair-d);padding:48px 0 42px;font-size:12px;letter-spacing:.1em;color:var(--ivory-dim)}
-.foot-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-bottom:28px;border-bottom:1px solid rgba(247,243,236,.08)}
-.foot-bot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-top:24px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
-.foot a{color:var(--champagne-l);border-bottom:1px solid rgba(234,208,166,.35);padding-bottom:2px}
+.q-nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:8px}
+.btn-ivory{background:var(--ivory);color:var(--void);border:none;padding:15px 30px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;display:inline-block;cursor:pointer;transition:.2s}
+.btn-ivory:hover{background:var(--sand)}
+.btn-ghost{background:transparent;color:var(--ivory);border:1px solid rgba(247,245,240,.28);padding:14px 24px;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;display:inline-block;cursor:pointer;transition:.2s}
+.btn-ghost:hover{border-color:var(--sand-l);color:var(--sand-l)}
+.q-panel{display:none}
+.q-panel.active{display:block}
+
+.foot{background:#090B0E;border-top:1px solid var(--hair);padding:46px 0;font-size:12px;letter-spacing:.08em;color:var(--muted)}
+.foot-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-bottom:24px;border-bottom:1px solid rgba(247,245,240,.08)}
+.foot-bot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-top:22px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.foot a{color:var(--sand-l);border-bottom:1px solid rgba(238,211,169,.35);padding-bottom:2px}
 
 @media(max-width:980px){
   .w{padding:0 18px}
+  .top-info{display:none}
   .nav-in{display:flex;justify-content:space-between;align-items:center;height:66px;gap:10px}
-  .nav-l,.nav-r .nav-hide-mob{display:none}
+  .nav-l,.nav-r .tel{display:none}
   .crest{text-align:left;min-width:0}
-  .crest b{font-size:17px;letter-spacing:.14em;white-space:nowrap}
-  .crest small{font-size:8px;letter-spacing:.16em;margin-top:3px;white-space:nowrap}
+  .crest b{font-size:17px;letter-spacing:.14em}
+  .crest small{font-size:8px;letter-spacing:.16em;margin-top:3px}
   .nav-r{gap:0;flex-shrink:0}
-  .nav-r .cta{padding:10px 14px;font-size:9px;letter-spacing:.14em;white-space:nowrap}
-  .hero{min-height:auto;padding:86px 0 36px}
-  .hero-body{padding:18px 18px 28px;gap:28px;grid-template-columns:1fr;margin:0}
-  .hero-body>div,.finder>div,.plates>article,.b-grid>div,.ai-grid>div,.plate,.plate-meta,.ai-letter{min-width:0}
-  .h-sub-top{font-size:10px;letter-spacing:.16em;margin-bottom:14px;gap:10px}
-  .h-sub-top::before{width:22px}
-  .hero h1{font-size:clamp(36px,10.5vw,52px);line-height:1.0;margin-bottom:18px}
-  .hero-p{font-size:15px;line-height:1.6;margin-bottom:24px}
-  .h-acts{flex-direction:column;align-items:stretch;gap:12px}
-  .btn-maison,.btn-hair{text-align:center;width:100%;padding:14px 20px}
-  .chapters{width:100%;justify-self:stretch}
-  .finder,.plates,.plates.flip,.b-grid,.ai-grid{grid-template-columns:1fr;gap:16px}
-  .finder{padding:18px 16px}
-  .f-col{border-right:none;padding-right:0}
-  .f-go{width:100%}
-  .sec-catalog,.sec-bordeaux,.sec-obsidian{padding:68px 0}
-  .cat-head{margin-bottom:36px;padding-bottom:24px;gap:20px}
-  .cat-head h2,.b-copy h2,.ai-grid h2{font-size:34px}
-  .cat-tabs{flex-wrap:wrap;gap:16px}
-  .plates{gap:36px;margin-bottom:44px}
-  .plate h3{font-size:26px}
-  .plate-top{flex-direction:column;gap:4px}
-  .b-grid,.ai-grid{gap:32px}
-  .b-cap{flex-direction:column;gap:4px}
-  .b-cell:first-child{padding-right:14px}
-  .b-cell:last-child{padding-left:14px}
-  .b-cell b{font-size:28px}
-  .ai-letter{padding:24px 18px}
-  .ai-l-body{font-size:19px}
+  .nav-r .cta{padding:10px 14px;font-size:9px;letter-spacing:.14em}
+  .hero{min-height:auto;padding:44px 18px 56px}
+  .hero-kicker{font-size:10px;letter-spacing:.16em;margin-bottom:14px}
+  .hero h1{font-size:clamp(30px,9vw,48px);letter-spacing:.01em;margin-bottom:16px}
+  .hero-lead{font-size:14.5px;line-height:1.6;margin-bottom:28px}
+  .soneva-bar,.d-grid,.v-grid,.quiz-wrap,.q-grid{grid-template-columns:1fr;min-width:0}
+  .sb-col,.d-card,.v-grid>div,.quiz-wrap>div,.quiz-box{min-width:0}
+  .sb-col{padding:14px 16px;border-right:none;border-bottom:1px solid rgba(247,245,240,.16)}
+  .sb-btn{padding:16px;width:100%}
+  .sec-dest,.sec-ins,.sec-quiz{padding:64px 0}
+  .sec-h{margin-bottom:28px;gap:18px}
+  .sec-h h2,.v-grid h2,.quiz-intro h2{font-size:32px}
+  .tab-btn{padding:11px 16px;font-size:10px}
+  .d-card h3{font-size:26px}
+  .d-top{flex-direction:column;gap:4px}
+  .v-grid{gap:36px}
+  .v-row{flex-direction:column;gap:4px;font-size:14px}
+  .quiz-wrap{gap:32px}
+  .quiz-box{padding:22px 16px}
+  .q-title{font-size:24px}
+  .q-nav{flex-direction:column;align-items:stretch}
+  .q-nav .btn-ivory,.q-nav .btn-ghost{text-align:center;width:100%}
+  .q-sum-row{flex-direction:column;gap:2px}
+  .q-sum-row b{text-align:left}
   .foot-top,.foot-bot{flex-direction:column;align-items:flex-start;gap:12px}
 }
 </style>
 </head>
 <body>
 
-<header class="nav" id="nav">
+<div class="top-info">
+  <div class="w top-info-in">
+    <span>Тбилиси · Батуми · Кахетия · Казбеги · @georgiaforyou</span>
+    <span>Онлайн-подбор 24/7 · Страховка 2026 за $2,5/день · +7 903 672-24-15</span>
+  </div>
+</div>
+
+<header class="nav">
   <div class="w nav-in">
     <nav class="nav-l">
-      <a href="#catalog">Туры 4–8 дней</a>
-      <a href="#catalog" onclick="switchTab('exc')">Экскурсии</a>
+      <a href="#catalog">Туры и экскурсии</a>
       <a href="#insurance">Страховка 2026</a>
+      <a href="#quiz">Подбор маршрута</a>
     </nav>
     <a class="crest" href="/">
       <b>Georgia For You</b>
       <small>Тбилиси · Кахетия · Батуми</small>
     </a>
     <div class="nav-r">
-      <a class="nav-hide-mob" href="#concierge" style="color:rgba(247,243,236,.82)">Подобрать маршрут</a>
-      <a class="cta" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%D0%BA%D1%83%20%D0%B2%20%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8E" target="_blank" rel="noopener">Telegram</a>
+      <a class="tel" href="tel:+79036722415">+7 903 672-24-15</a>
+      <a class="cta" href="#quiz">Пройти подбор</a>
     </div>
   </div>
 </header>
 
 <section class="hero">
-  <div class="hero-bg" id="heroBg" style="background-image:url('/gfy/caucasus-sunset-hero_film.jpg')"></div>
-  <div class="hero-scrim"></div>
+  <div class="hero-in">
+    <div class="hero-kicker">Местные гиды и маршруты по всей стране</div>
+    <h1>Туры и экскурсии<br>по Грузии</h1>
+    <p class="hero-lead">Готовые поездки на 4–8 дней с отелями 3★–4★, завтраками и всеми переездами. Однодневные выезды из Тбилиси и Батуми: в группе от $30 с человека или на машине с личным гидом от €50 за двоих.</p>
 
-  <div class="w hero-body">
-    <div>
-      <div class="h-sub-top">Тбилиси и Батуми · @georgiaforyou</div>
-      <h1>Туры и экскурсии<br><em>по Грузии</em></h1>
-      <p class="hero-p">Готовые маршруты на 4–8 дней с отелями 3★–4★, завтраками и всеми переездами. Однодневные выезды из Тбилиси и Батуми: в группе от $30 с человека или на своей машине с гидом от €50 за двоих.</p>
-      <div class="h-acts">
-        <a class="btn-maison" href="#catalog">Выбрать маршрут</a>
-        <a class="btn-hair" href="#concierge">Посчитать бюджет</a>
+    <div class="soneva-bar">
+      <div class="sb-col">
+        <label for="sFormat">Формат поездки</label>
+        <select id="sFormat">
+          <option value="Тур 4–8 дней с отелями">Тур 4–8 дней с отелями (от $490)</option>
+          <option value="Групповая экскурсия на 1 день">Групповая экскурсия ($30–$71)</option>
+          <option value="Индивидуально с личным гидом">Личный гид на машине (€50–€95)</option>
+          <option value="Только страховка 2026">Только страховка 2026 ($2,5/день)</option>
+        </select>
       </div>
-    </div>
-
-    <div class="chapters">
-      <button class="ch-btn on" type="button" onclick="setScene(0,this)"><span>Горы и дорога на Казбеги</span><i>I</i></button>
-      <button class="ch-btn" type="button" onclick="setScene(1,this)"><span>Виноградники Кахетии вечером</span><i>II</i></button>
-      <button class="ch-btn" type="button" onclick="setScene(2,this)"><span>Старый Тбилиси и Нарикала</span><i>III</i></button>
+      <div class="sb-col">
+        <label for="sCity">Откуда старт</label>
+        <select id="sCity">
+          <option value="Тбилиси">Из Тбилиси</option>
+          <option value="Батуми">Из Батуми</option>
+          <option value="Тбилиси + Батуми">Тбилиси + Батуми</option>
+          <option value="Пока не решили">Ещё не решили</option>
+        </select>
+      </div>
+      <div class="sb-col">
+        <label for="sGuests">Состав поездки</label>
+        <select id="sGuests">
+          <option value="Вдвоём">2 взрослых</option>
+          <option value="Семья с детьми">Семья с детьми</option>
+          <option value="1 гость">1 гость</option>
+          <option value="Компания 4+">Компания от 4 человек</option>
+        </select>
+      </div>
+      <button class="sb-btn" type="button" onclick="startQuizFromHero()">Подобрать</button>
     </div>
   </div>
+</section>
 
+<section class="sec-dest" id="catalog">
   <div class="w">
-    <div class="finder">
-      <div class="f-col">
-        <label for="fFormat">Как едете</label>
-        <select id="fFormat">
-          <option value="tours">Тур с отелями · 4–8 дней</option>
-          <option value="exc">Групповая экскурсия · $30–$71</option>
-          <option value="exc">Вдвоём с личным гидом · €50–€95</option>
-        </select>
-      </div>
-      <div class="f-col">
-        <label for="fCity">Откуда старт</label>
-        <select id="fCity">
-          <option>Из Тбилиси</option>
-          <option>Из Батуми</option>
-          <option>Тбилиси + Батуми</option>
-        </select>
-      </div>
-      <div class="f-col">
-        <label for="fRegion">Что посмотреть</label>
-        <select id="fRegion">
-          <option>Главное в Грузии</option>
-          <option>Горы и Казбеги</option>
-          <option>Винодельни Кахетии</option>
-          <option>Море и горная Аджария</option>
-        </select>
-      </div>
-      <div class="f-col">
-        <label for="fSeason">Когда планируете</label>
-        <select id="fSeason">
-          <option>Весна · апрель–май</option>
-          <option>Лето · июнь–август</option>
-          <option>Осень · сентябрь–октябрь</option>
-          <option>Зима и праздники</option>
-        </select>
-      </div>
-      <button class="f-go" type="button" onclick="applyFinder()">Показать</button>
-    </div>
-  </div>
-</section>
-
-<section class="sec-catalog" id="catalog">
-  <div class="w">
-    <div class="cat-head">
+    <div class="sec-h">
       <div>
-        <span class="kicker-d">Проверенные маршруты · Тбилиси, горы и море</span>
-        <h2>Куда поехать</h2>
+        <span class="eyebrow">Проверенные маршруты · горы, вино и море</span>
+        <h2>Куда поехать в Грузии</h2>
       </div>
-      <div class="cat-tabs">
-        <button class="cat-tab on" id="tabTours" type="button" onclick="switchTab('tours')">Туры 4–8 дней</button>
-        <button class="cat-tab" id="tabExc" type="button" onclick="switchTab('exc')">Экскурсии на 1 день</button>
-      </div>
-    </div>
-
-    <div id="viewTours">
-      <div class="plates">
-        <article class="plate">
-          <div class="plate-pic"><img src="/gfy/tbilisi-old-town_film.jpg" alt="Старый Тбилиси и Кахетия" loading="lazy"></div>
-          <div class="plate-meta">
-            <div class="plate-top"><span>01 · 8 дней · Тбилиси, Сигнахи, Батуми</span><b>от $707</b></div>
-            <h3>Летний грузинский поцелуй</h3>
-            <p>5 ночей в Тбилиси и 2 ночи в Батуми. В программе канатка из парка Рике к крепости Нарикала, дом-музей Чавчавадзе в Цинандали, дегустация в винном погребе Сигнахи. Отели с завтраками, все входные билеты и поезд Тбилиси–Батуми уже включены.</p>
-            <a class="plate-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D1%83%D1%80%20%C2%AB%D0%9B%D0%B5%D1%82%D0%BD%D0%B8%D0%B9%20%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D1%86%D0%B5%D0%BB%D1%83%D0%B9%C2%BB%20(8%20%D0%B4%D0%BD%D0%B5%D0%B9)" target="_blank" rel="noopener">Узнать ближайшие даты →</a>
-          </div>
-        </article>
-
-        <article class="plate">
-          <div class="plate-pic"><img src="/gfy/kazbegi-gergeti_film.jpg" alt="Храм Гергети и Казбек" loading="lazy"></div>
-          <div class="plate-meta">
-            <div class="plate-top"><span>02 · 8 дней · Мцхета, Казбеги, Кахетия</span><b>от $858</b></div>
-            <h3>Казбеги, Мцхета, Кахетия</h3>
-            <p>Военно-Грузинская дорога до перевала 2 379 м с подъёмом к храму Гергети под Казбеком. Отдельные дни на древнюю Мцхету, монастырь Джвари, Бодбе с дегустациями в семейных погребах Кахетии.</p>
-            <a class="plate-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D1%83%D1%80%20%D0%9A%D0%B0%D0%B7%D0%B1%D0%B5%D0%B3%D0%B8%2C%20%D0%9C%D1%86%D1%85%D0%B5%D1%82%D0%B0%20%D0%B8%20%D0%9A%D0%B0%D1%85%D0%B5%D1%82%D0%B8%D1%8F%20(8%20%D0%B4%D0%BD%D0%B5%D0%B9)" target="_blank" rel="noopener">Посмотреть программу →</a>
-          </div>
-        </article>
-      </div>
-
-      <div class="plates flip">
-        <article class="plate">
-          <div class="plate-pic"><img src="/gfy/batumi-sea-sunset_film.jpg" alt="Батуми и Чёрное море" loading="lazy"></div>
-          <div class="plate-meta">
-            <div class="plate-top"><span>03 · 8 дней · Тбилиси, Батуми, Аджария</span><b>от $686</b></div>
-            <h3>Солнечные истории у моря</h3>
-            <p>Начинаем в Тбилиси, заезжаем в Мцхету с Кахетией, потом садимся на поезд до Батуми. В горной Аджарии едем к водопаду Махунцети с арочным мостом царицы Тамары. Вечером ужин с аджарскими хачапури прямо из печи.</p>
-            <a class="plate-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D1%83%D1%80%20%C2%AB%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D1%83%20%D0%BC%D0%BE%D1%80%D1%8F%C2%BB%20(8%20%D0%B4%D0%BD%D0%B5%D0%B9)" target="_blank" rel="noopener">Уточнить стоимость →</a>
-          </div>
-        </article>
-
-        <article class="plate">
-          <div class="plate-pic"><img src="/gfy/kakheti-vineyard-sunset_film.jpg" alt="Алазанская долина и вино" loading="lazy"></div>
-          <div class="plate-meta">
-            <div class="plate-top"><span>04 · 4–6 дней · Под ваши даты</span><b>от $490</b></div>
-            <h3>Винная Кахетия на 4–6 дней</h3>
-            <p>Телави, Сигнахи, Бодбе, малые винодельни Алазанской долины. Выезжаем в 10:00 после завтрака: пробуем 6–8 сортов из квеври с тёплым хлебом шоти из тонэ. Вечером ужинаем на террасе с видом на Большой Кавказ.</p>
-            <a class="plate-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D1%83%D1%80%20%D0%BF%D0%BE%20%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%9A%D0%B0%D1%85%D0%B5%D1%82%D0%B8%D0%B8%20%D0%BD%D0%B0%204%E2%80%936%20%D0%B4%D0%BD%D0%B5%D0%B9" target="_blank" rel="noopener">Собрать под ваши даты →</a>
-          </div>
-        </article>
+      <div class="tabs">
+        <button class="tab-btn on" id="tabTours" type="button" onclick="switchTab('tours')">Туры 4–8 дней</button>
+        <button class="tab-btn" id="tabExc" type="button" onclick="switchTab('exc')">Экскурсии на 1 день</button>
       </div>
     </div>
 
-    <div id="viewExc" style="display:none">
-      <div class="plates">
-        <article class="plate">
-          <div class="plate-pic"><img src="/gfy/kazbegi-gergeti_film.jpg" alt="Казбеги за 1 день" loading="lazy"></div>
-          <div class="plate-meta">
-            <div class="plate-top"><span>В группе · Или вдвоём от €85</span><b>$35 / чел</b></div>
-            <h3>Военно-Грузинская дорога и Казбеги</h3>
-            <p>Едем мимо Жинвальского водохранилища к крепости Ананури. Дальше перевал Гудаури, обед с горячими хинкали в Пасанаури. Финальная точка: подъём к храму Гергети на высоте 2 170 м с видом на Казбек.</p>
-            <a class="plate-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%B2%20%D0%9A%D0%B0%D0%B7%D0%B1%D0%B5%D0%B3%D0%B8" target="_blank" rel="noopener">Записаться на выезд →</a>
-          </div>
-        </article>
+    <div class="d-grid" id="viewTours">
+      <article class="d-card">
+        <div class="d-pic"><img src="/gfy/tbilisi-old-town_film.jpg" alt="Старый Тбилиси и Кахетия" loading="lazy"></div>
+        <div class="d-top"><span>8 дней · Тбилиси, Сигнахи, Батуми</span><b>от $707</b></div>
+        <h3>Летний грузинский поцелуй</h3>
+        <p>5 ночей в Тбилиси и 2 ночи в Батуми. В программе канатка к крепости Нарикала, Цинандали, дегустация в винном погребе Сигнахи. Отели с завтраками, входные билеты и поезд Тбилиси–Батуми уже включены.</p>
+        <div class="d-actions">
+          <a class="d-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D1%83%D1%80%20%C2%AB%D0%9B%D0%B5%D1%82%D0%BD%D0%B8%D0%B9%20%D0%B3%D1%80%D1%83%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D1%86%D0%B5%D0%BB%D1%83%D0%B9%C2%BB%20(8%20%D0%B4%D0%BD%D0%B5%D0%B9)" target="_blank" rel="noopener">Узнать даты →</a>
+          <a class="d-link sub" href="#quiz" onclick="presetQuiz('Тур 4–8 дней с отелями','Тбилиси + Батуми')">Подобрать под себя</a>
+        </div>
+      </article>
 
-        <article class="plate">
-          <div class="plate-pic"><img src="/gfy/kakheti-vineyard-sunset_film.jpg" alt="Кахетия за 1 день" loading="lazy"></div>
-          <div class="plate-meta">
-            <div class="plate-top"><span>В группе · Или вдвоём от €75</span><b>$38 / чел</b></div>
-            <h3>Сигнахи, Бодбе, винные погреба</h3>
-            <p>Гуляем по крепостным стенам Сигнахи с панорамой на Алазанскую долину. На обед берём тёплый хлеб из тонэ с домашним сыром, потом заезжаем на дегустацию в семейный погреб.</p>
-            <a class="plate-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%B2%20%D0%9A%D0%B0%D1%85%D0%B5%D1%82%D0%B8%D1%8E%20%D0%B8%20%D0%A1%D0%B8%D0%B3%D0%BD%D0%B0%D1%85%D0%B8" target="_blank" rel="noopener">Записаться на выезд →</a>
-          </div>
-        </article>
-      </div>
+      <article class="d-card">
+        <div class="d-pic"><img src="/gfy/kazbegi-gergeti_film.jpg" alt="Храм Гергети и Казбек" loading="lazy"></div>
+        <div class="d-top"><span>8 дней · Мцхета, Казбеги, Кахетия</span><b>от $858</b></div>
+        <h3>Казбеги, Мцхета и Кахетия</h3>
+        <p>Военно-Грузинская дорога до перевала 2 379 м с подъёмом к храму Гергети под Казбеком. Отдельные дни на древнюю Мцхету, монастырь Джвари, Бодбе и дегустации в семейных погребах Кахетии.</p>
+        <div class="d-actions">
+          <a class="d-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D1%83%D1%80%20%D0%9A%D0%B0%D0%B7%D0%B1%D0%B5%D0%B3%D0%B8%2C%20%D0%9C%D1%86%D1%85%D0%B5%D1%82%D0%B0%20%D0%B8%20%D0%9A%D0%B0%D1%85%D0%B5%D1%82%D0%B8%D1%8F%20(8%20%D0%B4%D0%BD%D0%B5%D0%B9)" target="_blank" rel="noopener">Смотреть программу →</a>
+          <a class="d-link sub" href="#quiz" onclick="presetQuiz('Тур 4–8 дней с отелями','Тбилиси')">Подобрать под себя</a>
+        </div>
+      </article>
 
-      <div class="plates flip">
-        <article class="plate">
-          <div class="plate-pic"><img src="/gfy/tbilisi-old-town_film.jpg" alt="Мцхета, Джвари и Уплисцихе" loading="lazy"></div>
-          <div class="plate-meta">
-            <div class="plate-top"><span>В группе · Или вдвоём от €65</span><b>$30 / чел</b></div>
-            <h3>Мцхета, Джвари, пещерный город Уплисцихе</h3>
-            <p>Слияние Арагви и Куры со смотровой у монастыря Джвари. Внизу древний собор Светицховели, а после обеда едем в высеченный в скалах город Уплисцихе.</p>
-            <a class="plate-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%9C%D1%86%D1%85%D0%B5%D1%82%D0%B0%20%D0%B8%20%D0%A3%D0%BF%D0%BB%D0%B8%D1%81%D1%86%D0%B8%D1%85%D0%B5" target="_blank" rel="noopener">Записаться на выезд →</a>
-          </div>
-        </article>
+      <article class="d-card">
+        <div class="d-pic"><img src="/gfy/batumi-sea-sunset_film.jpg" alt="Батуми и Чёрное море" loading="lazy"></div>
+        <div class="d-top"><span>8 дней · Тбилиси, Батуми, Аджария</span><b>от $686</b></div>
+        <h3>Солнечные истории у моря</h3>
+        <p>Начинаем в Тбилиси, заезжаем в Мцхету с Кахетией, затем переезжаем поездом в Батуми. В горной Аджарии смотрим водопад Махунцети и арочный мост царицы Тамары, вечером ужинаем у моря.</p>
+        <div class="d-actions">
+          <a class="d-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D1%83%D1%80%20%C2%AB%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D1%83%20%D0%BC%D0%BE%D1%80%D1%8F%C2%BB%20(8%20%D0%B4%D0%BD%D0%B5%D0%B9)" target="_blank" rel="noopener">Уточнить стоимость →</a>
+          <a class="d-link sub" href="#quiz" onclick="presetQuiz('Тур 4–8 дней с отелями','Тбилиси + Батуми')">Подобрать под себя</a>
+        </div>
+      </article>
 
-        <article class="plate">
-          <div class="plate-pic"><img src="/gfy/batumi-sea-sunset_film.jpg" alt="Горная Аджария из Батуми" loading="lazy"></div>
-          <div class="plate-meta">
-            <div class="plate-top"><span>Из Батуми · Или вдвоём от €55</span><b>$35 / чел</b></div>
-            <h3>Горная Аджария: водопады, мост царицы Тамары</h3>
-            <p>Едем из Батуми в ущелье к водопаду Махунцети со старинным арочным мостом. На обратном пути заезжаем на застолье с домашним аджарским вином.</p>
-            <a class="plate-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%B2%20%D0%B3%D0%BE%D1%80%D0%BD%D1%83%D1%8E%20%D0%90%D0%B4%D0%B6%D0%B0%D1%80%D0%B8%D1%8E%20%D0%B8%D0%B7%20%D0%91%D0%B0%D1%82%D1%83%D0%BC%D0%B8" target="_blank" rel="noopener">Записаться на выезд →</a>
-          </div>
-        </article>
-      </div>
+      <article class="d-card">
+        <div class="d-pic"><img src="/gfy/kakheti-vineyard-sunset_film.jpg" alt="Алазанская долина и вино" loading="lazy"></div>
+        <div class="d-top"><span>4–6 дней · Под ваши даты</span><b>от $490</b></div>
+        <h3>Винная Кахетия на 4–6 дней</h3>
+        <p>Телави, Сигнахи, Бодбе и малые винодельни Алазанской долины. Выезжаем в 10:00 после завтрака: пробуем 6–8 сортов из квеври с тёплым хлебом шоти из тонэ, вечером ужинаем с видом на Кавказ.</p>
+        <div class="d-actions">
+          <a class="d-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D1%83%D1%80%20%D0%BF%D0%BE%20%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%9A%D0%B0%D1%85%D0%B5%D1%82%D0%B8%D0%B8%20%D0%BD%D0%B0%204%E2%80%936%20%D0%B4%D0%BD%D0%B5%D0%B9" target="_blank" rel="noopener">Собрать под даты →</a>
+          <a class="d-link sub" href="#quiz" onclick="presetQuiz('Тур 4–8 дней с отелями','Тбилиси')">Подобрать под себя</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="d-grid" id="viewExc" style="display:none">
+      <article class="d-card">
+        <div class="d-pic"><img src="/gfy/kazbegi-gergeti_film.jpg" alt="Казбеги за 1 день" loading="lazy"></div>
+        <div class="d-top"><span>В группе · Или вдвоём от €85</span><b>$35 / чел</b></div>
+        <h3>Военно-Грузинская дорога и Казбеги</h3>
+        <p>Едем мимо Жинвальского водохранилища к крепости Ананури. Дальше перевал Гудаури, обед с горячими хинкали в Пасанаури и подъём к храму Гергети на высоте 2 170 м с видом на Казбек.</p>
+        <div class="d-actions">
+          <a class="d-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%B2%20%D0%9A%D0%B0%D0%B7%D0%B1%D0%B5%D0%B3%D0%B8" target="_blank" rel="noopener">Записаться на выезд →</a>
+        </div>
+      </article>
+
+      <article class="d-card">
+        <div class="d-pic"><img src="/gfy/kakheti-vineyard-sunset_film.jpg" alt="Кахетия за 1 день" loading="lazy"></div>
+        <div class="d-top"><span>В группе · Или вдвоём от €75</span><b>$38 / чел</b></div>
+        <h3>Сигнахи, Бодбе и винные погреба</h3>
+        <p>Гуляем по крепостным стенам Сигнахи с панорамой на Алазанскую долину. На обед берём тёплый хлеб из тонэ с домашним сыром, затем заезжаем на дегустацию в семейный погреб.</p>
+        <div class="d-actions">
+          <a class="d-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%B2%20%D0%9A%D0%B0%D1%85%D0%B5%D1%82%D0%B8%D1%8E%20%D0%B8%20%D0%A1%D0%B8%D0%B3%D0%BD%D0%B0%D1%85%D0%B8" target="_blank" rel="noopener">Записаться на выезд →</a>
+        </div>
+      </article>
+
+      <article class="d-card">
+        <div class="d-pic"><img src="/gfy/tbilisi-old-town_film.jpg" alt="Мцхета, Джвари и Уплисцихе" loading="lazy"></div>
+        <div class="d-top"><span>В группе · Или вдвоём от €65</span><b>$30 / чел</b></div>
+        <h3>Мцхета, Джвари и Уплисцихе</h3>
+        <p>Слияние Арагви и Куры со смотровой у монастыря Джвари. Внизу древний собор Светицховели, а после обеда едем в высеченный в скалах город Уплисцихе.</p>
+        <div class="d-actions">
+          <a class="d-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%9C%D1%86%D1%85%D0%B5%D1%82%D0%B0%20%D0%B8%20%D0%A3%D0%BF%D0%BB%D0%B8%D1%81%D1%86%D0%B8%D1%85%D0%B5" target="_blank" rel="noopener">Записаться на выезд →</a>
+        </div>
+      </article>
+
+      <article class="d-card">
+        <div class="d-pic"><img src="/gfy/batumi-sea-sunset_film.jpg" alt="Горная Аджария из Батуми" loading="lazy"></div>
+        <div class="d-top"><span>Из Батуми · Или вдвоём от €55</span><b>$35 / чел</b></div>
+        <h3>Горная Аджария из Батуми</h3>
+        <p>Едем из Батуми в ущелье к водопаду Махунцети со старинным арочным мостом царицы Тамары. На обратном пути заезжаем на застолье с домашним аджарским вином.</p>
+        <div class="d-actions">
+          <a class="d-link" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%B2%20%D0%B3%D0%BE%D1%80%D0%BD%D1%83%D1%8E%20%D0%90%D0%B4%D0%B6%D0%B0%D1%80%D0%B8%D1%8E%20%D0%B8%D0%B7%20%D0%91%D0%B0%D1%82%D1%83%D0%BC%D0%B8" target="_blank" rel="noopener">Записаться на выезд →</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="sec-bordeaux" id="insurance">
-  <div class="w b-grid">
+<section class="sec-ins" id="insurance">
+  <div class="w v-grid">
     <div>
-      <div class="b-photo"><img src="/gfy/georgian-supra-wine_film.jpg" alt="Грузинская кухня и вино" loading="lazy"></div>
-      <div class="b-cap"><span>Кухня и вино</span><span>Хинкали в Пасанаури и семейные погреба в Кахетии</span></div>
+      <span class="eyebrow">Правила въезда с 2026 года</span>
+      <h2>Страховка в Грузию за 5 минут</h2>
+      <p>С 1 января 2026 года на границе проверяют медицинский полис с покрытием от 30 000 лари. Оформляем официальную страховку напрямую: к туру или отдельно, без визита в офис.</p>
+      <a class="btn-ivory" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%B2%20%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8E%20%D0%B7%D0%B0%20%242%2C5%2F%D0%B4%D0%B5%D0%BD%D1%8C" target="_blank" rel="noopener">Оформить полис за $2,5 / день</a>
     </div>
 
-    <div class="b-copy">
-      <div class="h-sub-top" style="margin-bottom:0">Правила въезда с 2026 года</div>
-      <h2>Страховка в Грузию <em>за 5 минут</em></h2>
-      <p>С 1 января 2026 года на границе проверяют медицинский полис с покрытием от 30 000 лари. Штраф за отсутствие полиса составляет 300 лари. Оформляем официальную страховку напрямую: к туру или отдельно.</p>
-
-      <div class="b-ledger">
-        <div class="b-cell"><b>$2,5</b><span>За один день поездки</span></div>
-        <div class="b-cell"><b>5 мин</b><span>Готовый PDF придёт в Telegram</span></div>
-      </div>
-
-      <div>
-        <a class="btn-maison" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%B2%20%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8E%20%D0%B7%D0%B0%20%242%2C5%2F%D0%B4%D0%B5%D0%BD%D1%8C" target="_blank" rel="noopener">Оформить страховку за $2,5 / день</a>
-      </div>
+    <div class="v-table">
+      <div class="v-row"><span>Стоимость за один день поездки</span><b>$2,5 / день</b></div>
+      <div class="v-row"><span>Обязательное покрытие по закону 2026</span><b>от 30 000 лари</b></div>
+      <div class="v-row"><span>Штраф на границе без полиса</span><b>300 лари</b></div>
+      <div class="v-row"><span>Срок оформления</span><b>5 минут</b></div>
+      <div class="v-row"><span>Готовый документ</span><b>PDF в Telegram</b></div>
     </div>
   </div>
 </section>
 
-<section class="sec-obsidian" id="concierge">
-  <div class="w ai-grid">
-    <div>
-      <div class="h-sub-top" style="margin-bottom:0">Расчёт поездки · отвечает сразу</div>
-      <h2>Посчитать маршрут и бюджет</h2>
-      <p class="lead">Выберите сценарий поездки. Увидите раскладку по дням с ориентиром по цене, чтобы сразу отправить этот вариант гиду в Тбилиси.</p>
-      <div class="ai-opts">
-        <button class="ai-opt on" type="button" onclick="pickAi(0,this)"><span>5 дней впервые: Тбилиси, Кахетия, Казбеги</span><i>→</i></button>
-        <button class="ai-opt" type="button" onclick="pickAi(1,this)"><span>Казбеги на своей машине с гидом для двоих</span><i>→</i></button>
-        <button class="ai-opt" type="button" onclick="pickAi(2,this)"><span>8 дней: Тбилиси и море в Батуми</span><i>→</i></button>
+<section class="sec-quiz" id="quiz">
+  <div class="w quiz-wrap">
+    <div class="quiz-intro">
+      <span class="eyebrow">Мини-подбор за 30 секунд · 24/7</span>
+      <h2>Соберите маршрут по Грузии под себя</h2>
+      <p>Ответьте на 3 коротких вопроса: гид в Тбилиси пришлёт 2–3 подходящих варианта с точными датами и стоимостью.</p>
+      <div class="quiz-perks">
+        <div class="quiz-perk"><span>Групповые и индивидуальные выезды</span><b>от $30</b></div>
+        <div class="quiz-perk"><span>Собственная команда на месте</span><b>Тбилиси и Батуми</b></div>
+        <div class="quiz-perk"><span>Заявки принимаем круглосуточно</span><b>Онлайн 24/7</b></div>
       </div>
     </div>
 
-    <div class="ai-letter">
-      <div class="ai-l-top"><span>План поездки · Georgia For You</span><span>Расчёт по дням</span></div>
-      <div class="ai-l-body" id="aiText">День 1: прилёт в Тбилиси, прогулка по Старому городу к Нарикале. День 2: Мцхета с монастырём Джвари. День 3: винодельни Сигнахи, Бодбе. День 4: перевал Гудаури с подъёмом к храму Гергети. День 5: серные бани перед вылетом. Страховку на 5 дней добавим сразу ($12,5).</div>
-      <div class="ai-l-price" id="aiPrice">От $520 с человека · отель 3★–4★ и завтраки входят</div>
-      <div>
-        <a class="btn-maison" id="aiCta" href="https://t.me/tyk14?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B0%20%D0%BF%D0%BE%20%D0%93%D1%80%D1%83%D0%B7%D0%B8%D0%B8%20%D0%BD%D0%B0%205%20%D0%B4%D0%BD%D0%B5%D0%B9" target="_blank" rel="noopener">Отправить гиду в Telegram</a>
+    <div class="quiz-box">
+      <div class="q-head">
+        <span class="q-step-lbl" id="qStepLabel">Шаг 1 из 4</span>
+        <span class="q-step-lbl" id="qStepHint">Формат поездки</span>
+      </div>
+      <div class="q-bar"><div class="q-bar-fill" id="qBarFill"></div></div>
+
+      <div class="q-panel active" data-step="1">
+        <div class="q-title">Какой формат вам ближе?</div>
+        <div class="q-grid">
+          <button class="q-opt" type="button" onclick="pickFormat('Тур 4–8 дней с отелями', this)"><strong>Тур 4–8 дней с отелями</strong><small>От $490: жильё, завтраки, переезды и гид</small></button>
+          <button class="q-opt" type="button" onclick="pickFormat('Групповая экскурсия на 1 день', this)"><strong>Групповая экскурсия</strong><small>От $30 до $71 за человека</small></button>
+          <button class="q-opt" type="button" onclick="pickFormat('Индивидуально с личным гидом', this)"><strong>Личный гид на машине</strong><small>От €50 до €95 за двоих, ваш темп</small></button>
+          <button class="q-opt" type="button" onclick="pickFormat('Только страховка 2026', this)"><strong>Только страховка 2026</strong><small>$2,5 в день, готовый PDF за 5 минут</small></button>
+        </div>
+        <div class="q-nav">
+          <span></span>
+          <button class="btn-ivory" type="button" onclick="goStep(2)">Далее →</button>
+        </div>
+      </div>
+
+      <div class="q-panel" data-step="2">
+        <div class="q-title">Откуда старт и что хочется увидеть?</div>
+        <div class="q-group-lbl">Город старта</div>
+        <div class="q-chips" id="qCityChips">
+          <button class="q-chip on" type="button" onclick="pickChip('city', this)">Тбилиси</button>
+          <button class="q-chip" type="button" onclick="pickChip('city', this)">Батуми</button>
+          <button class="q-chip" type="button" onclick="pickChip('city', this)">Тбилиси + Батуми</button>
+          <button class="q-chip" type="button" onclick="pickChip('city', this)">Пока не решили</button>
+        </div>
+        <div class="q-group-lbl">Что интереснее всего</div>
+        <div class="q-chips" id="qPlaceChips">
+          <button class="q-chip on" type="button" onclick="pickChip('place', this)">Главное за одну поездку</button>
+          <button class="q-chip" type="button" onclick="pickChip('place', this)">Горы и Казбеги</button>
+          <button class="q-chip" type="button" onclick="pickChip('place', this)">Винодельни Кахетии</button>
+          <button class="q-chip" type="button" onclick="pickChip('place', this)">Море и горная Аджария</button>
+          <button class="q-chip" type="button" onclick="pickChip('place', this)">Мцхета и древние города</button>
+        </div>
+        <div class="q-nav">
+          <button class="btn-ghost" type="button" onclick="goStep(1)">← Назад</button>
+          <button class="btn-ivory" type="button" onclick="goStep(3)">Далее →</button>
+        </div>
+      </div>
+
+      <div class="q-panel" data-step="3">
+        <div class="q-title">Даты, состав и страховка</div>
+        <div class="q-group-lbl">Когда планируете</div>
+        <div class="q-chips" id="qWhenChips">
+          <button class="q-chip" type="button" onclick="pickChip('when', this)">Уже в Грузии / на днях</button>
+          <button class="q-chip on" type="button" onclick="pickChip('when', this)">В ближайшие 1–2 месяца</button>
+          <button class="q-chip" type="button" onclick="pickChip('when', this)">Через 3–6 месяцев</button>
+          <button class="q-chip" type="button" onclick="pickChip('when', this)">Пока присматриваюсь</button>
+        </div>
+        <div class="q-group-lbl">Кто едет</div>
+        <div class="q-chips" id="qGuestChips">
+          <button class="q-chip on" type="button" onclick="pickChip('guests', this)">Вдвоём</button>
+          <button class="q-chip" type="button" onclick="pickChip('guests', this)">Семья с детьми</button>
+          <button class="q-chip" type="button" onclick="pickChip('guests', this)">1 гость</button>
+          <button class="q-chip" type="button" onclick="pickChip('guests', this)">Компания 4+</button>
+        </div>
+        <div class="q-group-lbl">Страховка 2026 ($2,5 / день)</div>
+        <div class="q-chips" id="qInsChips">
+          <button class="q-chip on" type="button" onclick="pickChip('ins', this)">Добавить к расчёту</button>
+          <button class="q-chip" type="button" onclick="pickChip('ins', this)">Полис уже есть</button>
+        </div>
+        <div class="q-nav">
+          <button class="btn-ghost" type="button" onclick="goStep(2)">← Назад</button>
+          <button class="btn-ivory" type="button" onclick="goStep(4)">Показать сводку →</button>
+        </div>
+      </div>
+
+      <div class="q-panel" data-step="4">
+        <div class="q-title">Запрос готов — отправьте гиду</div>
+        <p class="q-sub">Текст вашего маршрута подставится в Telegram автоматически.</p>
+        <div class="q-summary" id="qSummary"></div>
+        <div class="q-nav">
+          <a class="btn-ivory" id="qTgBtn" href="#" target="_blank" rel="noopener">Отправить в Telegram</a>
+          <button class="btn-ghost" type="button" onclick="goStep(1)">Изменить ответы</button>
+        </div>
       </div>
     </div>
   </div>
@@ -517,43 +545,102 @@ a{color:inherit;text-decoration:none}
       <div>Тбилиси · Кахетия · Казбеги · Батуми · <a href="tel:+79036722415">+7 903 672-24-15</a> · <a href="https://instagram.com/georgiaforyou" target="_blank" rel="noopener">@georgiaforyou</a> · <a href="https://t.me/tyk14" target="_blank" rel="noopener">Telegram</a></div>
     </div>
     <div class="foot-bot">
-      <span>© 2026 georgiaforyou.ru · <a href="/privacy.html" style="border:none;color:var(--ivory-dim)">Политика конфиденциальности</a></span>
-      <span>Нравится этот сайт? <a href="https://neirolid.ru/" target="_blank" rel="noopener">Разработка сайтов и ИИ-помощников — НейроЛид</a></span>
+      <span>© 2026 georgiaforyou.ru · <a href="/privacy.html" style="border:none;color:var(--muted)">Политика конфиденциальности</a></span>
+      <span>Нужен такой же сайт? <a href="https://neirolid.ru/" target="_blank" rel="noopener">НейроЛид · разработка под ключ</a></span>
     </div>
   </div>
 </footer>
 
 <script>
-const SCENES = ['/gfy/caucasus-sunset-hero_film.jpg','/gfy/kakheti-vineyard-sunset_film.jpg','/gfy/tbilisi-old-town_film.jpg'];
-function setScene(i, btn){
-  document.querySelectorAll('.ch-btn').forEach(b=>b.classList.remove('on'));
-  btn.classList.add('on');
-  document.getElementById('heroBg').style.backgroundImage = `url('${SCENES[i]}')`;
-}
+const QUIZ = {
+  format: 'Тур 4–8 дней с отелями',
+  city: 'Тбилиси',
+  place: 'Главное за одну поездку',
+  when: 'В ближайшие 1–2 месяца',
+  guests: 'Вдвоём',
+  ins: 'Добавить к расчёту'
+};
+const HINTS = ['', 'Формат поездки', 'Старт и места', 'Даты и состав', 'Отправка гиду'];
+
 function switchTab(mode){
-  document.getElementById('tabTours').classList.toggle('on', mode==='tours');
-  document.getElementById('tabExc').classList.toggle('on', mode==='exc');
-  document.getElementById('viewTours').style.display = mode==='tours' ? 'block' : 'none';
-  document.getElementById('viewExc').style.display = mode==='exc' ? 'block' : 'none';
+  document.getElementById('viewTours').style.display = mode === 'tours' ? 'grid' : 'none';
+  document.getElementById('viewExc').style.display = mode === 'exc' ? 'grid' : 'none';
+  document.getElementById('tabTours').classList.toggle('on', mode === 'tours');
+  document.getElementById('tabExc').classList.toggle('on', mode === 'exc');
 }
-function applyFinder(){
-  const fmt = document.getElementById('fFormat').value;
-  switchTab(fmt);
-  document.getElementById('catalog').scrollIntoView({behavior:'smooth'});
+
+function goStep(n){
+  document.querySelectorAll('.q-panel').forEach(p => p.classList.toggle('active', Number(p.dataset.step) === n));
+  document.getElementById('qStepLabel').textContent = `Шаг ${n} из 4`;
+  document.getElementById('qStepHint').textContent = HINTS[n] || '';
+  document.getElementById('qBarFill').style.width = `${n * 25}%`;
+  if(n === 4) renderSummary();
 }
-const AI_DATA = [
-  ['День 1: прилёт в Тбилиси, прогулка по Старому городу и Нарикале. День 2: Мцхета и Джвари. День 3: винодельни Сигнахи и Бодбе. День 4: перевал Гудаури и храм Гергети в Казбеги. День 5: серные бани и трансфер в аэропорт. Страховку на 5 дней добавим сразу ($12,5).','От $520 с человека · отель 3★–4★ и завтраки входят','Здравствуйте! Хочу расчёт маршрута по Грузии на 5 дней (Тбилиси, Кахетия, Казбеги)'],
-  ['Забираем прямо от отеля в Тбилиси в удобное вам время. Едем мимо Жинвальского водохранилища к крепости Ананури, делаем остановку на горячие хинкали в Пасанаури и поднимаемся к храму Гергети на высоте 2 170 м.','От €85 за двоих · вся машина и гид только ваши','Здравствуйте! Хочу индивидуальную поездку в Казбеги для двоих'],
-  ['5 ночей в Тбилиси с выездами в Мцхету и Кахетию, затем утренний поезд Stadler к морю в Батуми (5 часов в пути), 2 ночи на побережье и поездка к водопаду Махунцети в горной Аджарии.','От $686 с человека · отели 3★–4★ на выбор','Здравствуйте! Хочу тур Тбилиси + море в Батуми на 8 дней']
-];
-function pickAi(i, btn){
-  document.querySelectorAll('.ai-opt').forEach(b=>b.classList.remove('on'));
+
+function pickFormat(val, btn){
+  QUIZ.format = val;
+  document.querySelectorAll('[data-step="1"] .q-opt').forEach(b => b.classList.remove('on'));
+  if(btn) btn.classList.add('on');
+  setTimeout(() => goStep(2), 160);
+}
+
+function pickChip(key, btn){
+  QUIZ[key] = btn.textContent.trim();
+  btn.parentElement.querySelectorAll('.q-chip').forEach(c => c.classList.remove('on'));
   btn.classList.add('on');
-  document.getElementById('aiText').textContent = AI_DATA[i][0];
-  document.getElementById('aiPrice').textContent = AI_DATA[i][1];
-  document.getElementById('aiCta').href = 'https://t.me/tyk14?text=' + encodeURIComponent(AI_DATA[i][2]);
 }
-window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled', window.scrollY>40));
+
+function startQuizFromHero(){
+  QUIZ.format = document.getElementById('sFormat').value;
+  QUIZ.city = document.getElementById('sCity').value;
+  QUIZ.guests = document.getElementById('sGuests').value;
+  syncChips();
+  goStep(2);
+  document.getElementById('quiz').scrollIntoView({behavior:'smooth'});
+}
+
+function presetQuiz(format, city){
+  QUIZ.format = format;
+  QUIZ.city = city;
+  syncChips();
+  goStep(3);
+}
+
+function syncChips(){
+  document.querySelectorAll('[data-step="1"] .q-opt').forEach(b => {
+    const t = b.querySelector('strong') ? b.querySelector('strong').textContent.trim() : '';
+    b.classList.toggle('on', QUIZ.format.indexOf(t.split(' ')[0]) === 0);
+  });
+  [['#qCityChips','city'],['#qPlaceChips','place'],['#qWhenChips','when'],['#qGuestChips','guests'],['#qInsChips','ins']].forEach(([sel,key])=>{
+    document.querySelectorAll(sel+' .q-chip').forEach(c=>c.classList.toggle('on', c.textContent.trim()===QUIZ[key]));
+  });
+}
+
+function renderSummary(){
+  const rows = [
+    ['Формат', QUIZ.format],
+    ['Город старта', QUIZ.city],
+    ['Интересы', QUIZ.place],
+    ['Когда планируете', QUIZ.when],
+    ['Состав', QUIZ.guests],
+    ['Страховка 2026', QUIZ.ins]
+  ];
+  document.getElementById('qSummary').innerHTML = rows.map(([k,v]) =>
+    `<div class="q-sum-row"><span>${k}</span><b>${v}</b></div>`
+  ).join('');
+  const msg = [
+    'Здравствуйте! Подберите, пожалуйста, поездку по Грузии (Georgia For You):',
+    `• Формат: ${QUIZ.format}`,
+    `• Город старта: ${QUIZ.city}`,
+    `• Что посмотреть: ${QUIZ.place}`,
+    `• Когда: ${QUIZ.when}`,
+    `• Состав: ${QUIZ.guests}`,
+    `• Страховка 2026: ${QUIZ.ins}`
+  ].join('\n');
+  document.getElementById('qTgBtn').href = 'https://t.me/tyk14?text=' + encodeURIComponent(msg);
+}
+
+syncChips();
 </script>
 </body>
 </html>
